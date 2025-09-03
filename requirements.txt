@@ -1,0 +1,15 @@
+
+openai-whisper==20231117
+torch==2.1.2
+torchaudio==2.1.2
+pyannote.audio==3.3.2
+transformers==4.44.0
+huggingface-hub==0.24.5
+```
+
+# ⚡ Notes:
+
+# * These are **stable recent versions** that work together.
+# * They’ll install GPU support automatically if CUDA is present.
+# * If someone is on Windows without CUDA, it will fall back to CPU.
+# * But it would take longer to run if its on CPU
